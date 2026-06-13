@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+data/*.xls
+data/*.xlsx
+data/*.csv
+!data/README.md
+!examples/example_wos_minimal.csv
+.env
+*.log

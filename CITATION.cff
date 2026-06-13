@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "LLM-Assisted Urban Thermal Corridor Literature Review Pipeline"
+message: "If you use this code, please cite the associated manuscript and this repository."
+type: software
+authors:
+  - name: "Dilee-King and coauthors"
+date-released: 2026-06-13
+repository-code: "https://github.com/Dilee-King/urban-thermal-llm-review-code"
+license: MIT
